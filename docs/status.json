@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T16:04:25.076403+00:00",
+  "updated_at": "2026-12-02T21:42:29.833680+00:00",
   "verified_events": 5,
-  "pending_events": 80,
+  "pending_events": 85,
   "fetch_failures": [
     {
       "source": "国家公务员局考试录用专题",
@@ -72,10 +72,6 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "西藏人社厅",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
       "source": "甘肃组工网",
       "error": "<urlopen error timed out>"
     },
@@ -85,7 +81,7 @@
     },
     {
       "source": "宁夏人事考试中心",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "新疆人事考试中心",
