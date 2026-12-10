@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T11:15:34.403701+00:00",
+  "updated_at": "2026-12-10T14:26:43.795885+00:00",
   "verified_events": 5,
-  "pending_events": 94,
+  "pending_events": 98,
   "fetch_failures": [
     {
       "source": "国家公务员局考试录用专题",
@@ -45,7 +45,7 @@
     },
     {
       "source": "湖南人事考试网",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1018)>"
     },
     {
       "source": "广西人事考试网",
@@ -81,7 +81,7 @@
     },
     {
       "source": "宁夏人事考试中心",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "新疆人事考试中心",
