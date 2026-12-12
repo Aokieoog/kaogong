@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:03:37.629093+00:00",
+  "updated_at": "2026-12-12T14:49:47.264096+00:00",
   "verified_events": 5,
   "pending_events": 100,
   "fetch_failures": [
@@ -81,7 +81,7 @@
     },
     {
       "source": "宁夏人事考试中心",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "新疆人事考试中心",
