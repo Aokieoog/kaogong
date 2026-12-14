@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T13:22:11.861300+00:00",
+  "updated_at": "2026-12-14T14:02:00.724987+00:00",
   "verified_events": 5,
-  "pending_events": 100,
+  "pending_events": 102,
   "fetch_failures": [
     {
       "source": "国家公务员局考试录用专题",
@@ -81,7 +81,7 @@
     },
     {
       "source": "宁夏人事考试中心",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "新疆人事考试中心",
