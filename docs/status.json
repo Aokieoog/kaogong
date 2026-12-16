@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-15T19:36:15.062481+00:00",
+  "updated_at": "2026-12-16T11:49:26.039792+00:00",
   "verified_events": 5,
-  "pending_events": 104,
+  "pending_events": 105,
   "fetch_failures": [
     {
       "source": "国家公务员局考试录用专题",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "source": "北京组工网",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
@@ -89,7 +85,7 @@
     },
     {
       "source": "宁夏人事考试中心",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "新疆人事考试中心",
