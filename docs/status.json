@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:06:22.196299+00:00",
+  "updated_at": "2026-12-20T04:56:05.570218+00:00",
   "verified_events": 5,
   "pending_events": 107,
   "fetch_failures": [
@@ -52,10 +52,6 @@
       "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1018)>"
     },
     {
-      "source": "广东组织工作网",
-      "error": "<urlopen error [Errno 111] Connection refused>"
-    },
-    {
       "source": "广西人事考试网",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
@@ -78,6 +74,10 @@
     {
       "source": "云岭先锋网",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "西藏人社厅",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "source": "甘肃组工网",
